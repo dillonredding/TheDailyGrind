@@ -1,5 +1,3 @@
-//
-
 import SwiftUI
 
 @main
@@ -8,5 +6,6 @@ struct TheDailyGrindApp: App {
         WindowGroup {
             ContentView()
         }
+        .modelContainer(for: CoffeeBean.self)
     }
 }

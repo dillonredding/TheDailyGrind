@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VariablesViewState
+   version = "1.0">
+   <ContextStates>
+      <ContextState
+         contextName = "ContentView.importShots(from:):ContentView.swift">
+      </ContextState>
+      <ContextState
+         contextName = "ExtractEspressoView.setIdealExtraction():ExtractEspressoView.swift">
+      </ContextState>
+      <ContextState
+         contextName = "closure #4 in closure #1 in ContentView.body.getter:ContentView.swift">
+      </ContextState>
+      <ContextState
+         contextName = "closure #1 in closure #4 in EditCoffeeBeanView.body.getter:EditCoffeeBeanView.swift">
+         <PersistentStrings>
+            <PersistentString
+               value = "shot.yield">
+            </PersistentString>
+            <PersistentString
+               value = "shot.recipe">
+            </PersistentString>
+         </PersistentStrings>
+      </ContextState>
+   </ContextStates>
+</VariablesViewState>
